@@ -25,6 +25,24 @@
 </section>
 <div class="section-heading"><div><span class="eyebrow">MÓDULOS DE INSPEÇÃO</span><h2>Selecione o setor</h2></div><span class="muted">06 módulos de inspeção</span></div>
 <div id="sectorGrid" class="sector-grid"></div>
+<section class="integrated-modules" aria-labelledby="integratedModulesTitle">
+ <div class="section-heading"><div><span class="eyebrow">MÓDULOS COMPLEMENTARES</span><h2 id="integratedModulesTitle">Ferramentas especializadas</h2><p class="muted">Acesse aplicações complementares da plataforma Auditoria 360.</p></div></div>
+ <div class="integrated-module-grid">
+  <a class="sector-card integrated-module-card" href="https://ldfgl.github.io/Vistoria-Obras/" target="_blank" rel="noopener noreferrer">
+   <div class="sector-icon" aria-hidden="true">🏗️</div>
+   <h3>Vistoria de Obras</h3>
+   <p>Checklist de auditoria das medições por contrato, constatações, planos de ação e emissão de relatórios em Word e PDF.</p>
+   <div class="card-foot"><span>OBRAS · MEDIÇÕES</span><span>ACESSAR ↗</span></div>
+  </a>
+  <a class="sector-card integrated-module-card" href="https://ldfgl.github.io/Vistoria-Fotogr-fica_rev/" target="_blank" rel="noopener noreferrer">
+   <div class="sector-icon" aria-hidden="true">📷</div>
+   <h3>Vistoria Fotográfica</h3>
+   <p>Registro de evidências em campo, identificação de pavimentos e ambientes, marca d’água, observações e relatório fotográfico em PDF.</p>
+   <div class="card-foot"><span>VISION · EVIDÊNCIAS</span><span>ACESSAR ↗</span></div>
+  </a>
+ </div>
+ <p class="integrated-modules-note">Os módulos complementares abrem em aplicações próprias. Nesta etapa, os dados, fotos e históricos permanecem separados por aplicação e navegador; ainda não existe sincronização ou painel unificado entre eles.</p>
+</section>
 <div class="notice"><b>Orientação:</b> cada setor possui roteiro próprio. Registre as condições observadas e as evidências fotográficas. O módulo FG Moradia é uma vistoria de entrega e não possui pontuação.</div>
 </section>
 <section id="historyView" class="history-view hidden" aria-labelledby="historyTitle"><div class="history-heading"><div><span class="eyebrow">REGISTROS LOCAIS</span><h1 id="historyTitle">Histórico de inspeções</h1><p class="muted">Consulte inspeções concluídas, evidências, planos de ação e relatórios arquivados neste dispositivo.</p></div><button type="button" class="btn secondary" id="historyBack">← Voltar ao painel</button></div><div class="history-toolbar"><label>Filtrar por módulo<select id="historyModule"><option value="all">Todos os módulos</option><option value="auditoria">Auditoria Interna</option><option value="engenharia">Engenharia</option><option value="qualidade">Qualidade</option><option value="almoxarifado">Almoxarifado</option><option value="sesmt">SESMT</option><option value="fg-moradia">FG Moradia</option></select></label><label>Pesquisar<input id="historySearch" type="search" placeholder="Código, obra ou responsável"></label></div><div id="historyList" class="history-list"></div><section class="dashboard-panel archive-panel history-archive"><div class="panel-title"><h2>Relatórios finalizados</h2><span>Arquivo local de PDFs</span></div><p class="muted">Os arquivos ficam armazenados no IndexedDB deste navegador. Não há sincronização entre dispositivos.</p><div id="finalizedReports"></div></section></section>
