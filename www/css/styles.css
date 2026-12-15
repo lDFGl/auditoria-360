@@ -374,3 +374,11 @@ body[data-theme="dark"] .rating button[aria-pressed=true].r-ni{background:#c6282
 body[data-theme="dark"] .legend .na,
 body[data-theme="dark"] .rating button[aria-pressed=true].r-na{background:#08799f;color:#fff}
 :focus-visible{outline:3px solid #4b9eaa;outline-offset:3px}
+
+/* Módulos complementares da plataforma */
+.integrated-modules{margin-top:42px}
+.integrated-module-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.integrated-module-card{display:block;color:inherit;text-decoration:none}
+.integrated-module-card:focus-visible{outline:3px solid #4b9eaa;outline-offset:4px}
+.integrated-modules-note{margin:14px 2px 0;color:var(--muted);font-size:11px;line-height:1.6}
+@media(max-width:640px){.integrated-module-grid{grid-template-columns:1fr}}
